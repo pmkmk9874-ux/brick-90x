@@ -1,1 +1,12 @@
 manifest.json
+{
+  "name": "BRICK 90X",
+  "short_name": "BRICK 90X",
+  "description": "Jeu BRICK 90X par PMK",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1B2D59",
+  "theme_color": "#142347",
+  "icons": []
+}
